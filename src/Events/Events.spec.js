@@ -19,5 +19,6 @@ describe('Events', () => {
     button.props.onPress();
     
     expect(text.props.children).toBe(2);
+    
   });
 });
