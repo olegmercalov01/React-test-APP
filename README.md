@@ -1,4 +1,3 @@
-# React Native Testing
 
 <p align="center">
   <a href="https://github.com/tuantvk/WtfReactNativeTesting/issues">
@@ -19,20 +18,6 @@
   <img src="assets/testing-app.png" alt="testing-app" />
 <p>
 
-
-
-## Table Contents
-
-1. [ Setting. ](#setting)
-2. [ Hello world testing ](#hello-world-testing)
-3. [ Text and Props Testing ](#text-and-props-testing)
-4. [ TextInput Testing ](#textinput-testing)
-5. [ Lifecycle Methods Testing ](#lifecycle-methods-testing)
-6. [ Basics of snapshot testing ](#basics-of-snapshot-testing)
-7. [ Events Testing ](#events-testing)
-8. [ Events Hook Testing ](#events-hook-testing)
-9. [ Enzyme Members Testing](#enzyme-members-testing)
-10. [ Wrap up ](#wrap-up)
 
 
 ## What are we unit testing exactly ? :rotating_light:
